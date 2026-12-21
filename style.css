@@ -403,7 +403,7 @@ a {
 }
 
 .member-card:hover .member-photo img {
-   transform: scale(1.04)
+   transform: none; /* 拡大を無効化 */
 }
 
 .member-number {
@@ -540,45 +540,48 @@ a {
    margin-right: 8px
 }
 .site-footer {
-   background: #302a2d;
-   color: white;
-   text-align: center;
-   padding: 54px 20px 24px;
-   display: flex;
-   flex-direction: column;
-   align-items: center
+  background: #302a2d; /* ダークグレー背景 */
+  color: white; /* 白い文字 */
+  text-align: center;
+  padding: 54px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
 .footer-logo {
-   font: 800 34px/.95 Outfit, sans-serif;
-   letter-spacing: -.06em
+  font: 800 34px/.95 Outfit, sans-serif;
+  letter-spacing: -.06em;
+  color: white;
+  text-decoration: none;
 }
 
 .footer-logo span {
-   display: block
+  display: block;
 }
 
-.site-footer>p {
-   font: 600 9px Outfit, sans-serif;
-   letter-spacing: .2em;
-   color: #e9b3ca;
-   margin: 20px 0 28px
+.site-footer > p {
+  font: 600 9px Outfit, sans-serif;
+  letter-spacing: .2em;
+  color: #e9b3ca;
+  margin: 20px 0 28px;
 }
 
 .back-top {
-   border: 1px solid #77666e;
-   border-radius: 99px;
-   padding: 9px 18px;
-   font: 600 10px Outfit, sans-serif;
-   letter-spacing: .12em
+  border: 1px solid #77666e;
+  border-radius: 99px;
+  padding: 9px 18px;
+  font: 600 10px Outfit, sans-serif;
+  letter-spacing: .12em;
+  color: white;
+  text-decoration: none;
 }
 
 .site-footer small {
-   font-size: 9px;
-   color: #a99ba2;
-   margin-top: 46px
+  font-size: 9px;
+  color: #a99ba2;
+  margin-top: 46px;
 }
-
 @media(max-width:700px) {
    .site-header {
       height: 68px;
